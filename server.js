@@ -36,3 +36,4 @@ app.post("/chat", async (req, res) => {
 app.listen(3000, () => {
   console.log("Serveur IA actif sur port 3000");
 });
+// test
